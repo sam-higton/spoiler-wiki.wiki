@@ -1,3 +1,23 @@
+### roles
+
+**global: admin**
+* full control over everything
+
+**canon: admin**
+* assign roles within canon
+* create works and milestones within canon
+
+**canon: mod**
+* approve changes within canon
+* assign junior contributor role
+
+**canon: authorized contributor**
+* approve own changes
+
+**canon: junior contributor**
+* create snippets
+* create topics
+
 ### contribute page layout
 
 * contribute admin
